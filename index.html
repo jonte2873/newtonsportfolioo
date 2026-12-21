@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | John Newton</title>
+<meta name="description" content="John Newton — Full-Stack Web Developer & Graphic Designer from Kenya.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<!-- apply the saved theme before the page paints (no flash) -->
+<script>document.documentElement.dataset.theme = localStorage.getItem('jn-theme') || 'dark';</script>
+</head>
+<body>
+
+<header>
+  <div class="nav-bar">
+    <a class="logo" href="index.html">John <span>Newton</span></a>
+    <nav id="menu">
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="resume.html">Résumé</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <button class="icon-button" id="theme-btn" aria-label="Light or dark theme"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+      <button class="icon-button" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span class="bars"><i></i><i></i><i></i></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <div>
+        <p class="status"><i></i> Open to work and freelance projects</p>
+        <p class="welcome">Welcome to my portfolio</p>
+        <h1>John <span>Newton</span></h1>
+        <p class="answer">I'm a <span class="typing"><span id="typing"></span><span class="cursor"></span></span></p>
+        <p class="muted">
+          Hello, welcome to my portfolio website! I'm passionate about creating responsive and
+          user-friendly websites. My goal is to build websites that are not only visually appealing
+          but also functional and accessible to all users. Developing is fun: learn, design, code,
+          troubleshoot and solve problems.
+        </p>
+        <div class="button-row">
+          <a class="button primary" href="resume.html">Download CV</a>
+          <a class="button ghost" href="contact.html">Get in touch</a>
+        </div>
+        <div class="social"></div>
+      </div>
+
+      <div class="photo-box">
+        <div class="photo-ring">
+          <img src="images/john-hero.jpg" alt="John Newton sitting on a chair, full portrait" width="1000" height="1000">
+        </div>
+        <div class="photo-badge"><strong>John Newton</strong><span>Full-Stack Developer</span></div>
+        <img class="float-logo l1" src="images/logos/html5.svg" alt="HTML5">
+        <img class="float-logo l2" src="images/logos/css3.svg" alt="CSS3">
+        <img class="float-logo l3" src="images/logos/javascript.svg" alt="JavaScript">
+        <img class="float-logo l4" src="images/logos/php.svg" alt="PHP">
+        <img class="float-logo l5" src="images/logos/mysql.svg" alt="MySQL">
+      </div>
+    </div>
+  </section>
+
+  <!-- NUMBERS -->
+  <section class="section alt">
+    <div class="container stats reveal">
+      <div><strong data-count="5">5</strong>Technologies</div>
+      <div><strong data-count="2">2</strong>Skills: code &amp; design</div>
+      <div><strong data-count="1">1</strong>Full-stack app built</div>
+      <div><strong data-count="100" data-suffix="%">100%</strong>Responsive</div>
+    </div>
+  </section>
+
+  <!-- WHAT I DO -->
+  <section class="section">
+    <div class="container">
+      <h2 class="center reveal">What I <span class="accent">do</span></h2>
+      <div class="grid">
+        <div class="card reveal"><h3>Front-end development</h3><p class="muted">HTML5, CSS3 and JavaScript for fast, interactive pages that work on any screen.</p></div>
+        <div class="card reveal"><h3>Full-stack apps</h3><p class="muted">PHP and MySQL back ends with login, CRUD and secure database queries.</p></div>
+        <div class="card reveal"><h3>Graphic design</h3><p class="muted">Clean layouts, colours and visuals that give projects a professional look.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY + WHY HIRE ME -->
+  <section class="section alt" id="gallery">
+    <div class="container">
+      <h2 class="center reveal" style="margin-bottom:10px;">Gallery <span class="accent">&amp;</span> why hire me</h2>
+      <p class="muted center reveal" style="margin-bottom:34px;">Click a photo to view it full screen.</p>
+
+      <div class="gallery">
+        <figure class="reveal">
+          <div class="frame"><img class="zoomable" src="images/john-new.jpg" alt="John Newton seated on a chair, hand on chin" loading="lazy"></div>
+          <figcaption><strong>John Newton</strong><span>Web developer and graphic designer based in Kenya.</span></figcaption>
+        </figure>
+        <figure class="reveal">
+          <div class="frame"><img class="zoomable" src="images/john-1.jpg" alt="John Newton in a blue studio with a palm plant and lantern" loading="lazy"></div>
+          <figcaption><strong>Portrait edit</strong><span>I edit my own photos and visuals, so every page I build looks finished.</span></figcaption>
+        </figure>
+        <figure class="reveal">
+          <div class="frame"><img class="zoomable" src="images/john-2.jpg" alt="John Newton posing against a glowing blue backdrop" loading="lazy"></div>
+          <figcaption><strong>Portrait 2 edit</strong><span>Design and code in one person: layout, graphics and working features.</span></figcaption>
+        </figure>
+      </div>
+
+      <div class="hire-box">
+        <div class="card reveal">
+          <h3>Why you should hire me</h3>
+          <ul class="checklist">
+            <li><strong>I finish real apps.</strong> My BudgetWise tracker has login, transactions, monthly budgets, charts, CSV import/export and printable reports.</li>
+            <li><strong>Secure by default.</strong> Hashed passwords, prepared statements and validated input.</li>
+            <li><strong>Works on every screen.</strong> Every page is built phone-first, then tablet and desktop.</li>
+            <li><strong>Design and code together.</strong> One person for the look, the layout and the working features.</li>
+            <li><strong>Clean, tidy code.</strong> Organised files with comments, so it is easy to edit later.</li>
+            <li><strong>Technical and people-focused.</strong> I am an AWS Cloud Practitioner, and my barista and mixology training taught me to serve people well.</li>
+            <li><strong>Always learning.</strong> Trained in Web Development (WEB 101) at KCA University PTTI, 2026.</li>
+          </ul>
+        </div>
+
+        <div class="card reveal">
+          <h3>I'm open to</h3>
+          <!-- edit this list to match what you want to be hired for -->
+          <span class="tag">Freelance websites</span><span class="tag">Internships &amp; attachments</span><span class="tag">Junior developer roles</span><span class="tag">Logos &amp; posters</span>
+          <p class="muted" style="margin-top:18px;">Tell me what you need and I will reply with a plan.</p>
+          <div class="button-row">
+            <a class="button primary" href="contact.html">Hire me</a>
+            <a class="button" href="resume.html">View résumé</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <!-- These are SAMPLE reviews. Replace the text, name and role with real feedback before you publish.
+       TO ADD A PROFILE PICTURE: save a square photo as images/reviews/review-1.jpg (review-2.jpg, review-3.jpg for the others).
+       No code changes needed. If the file is missing, the default avatar-N.svg is shown. -->
+  <section class="section" id="reviews">
+    <div class="container">
+      <h2 class="center reveal">What people <span class="accent">say</span></h2>
+      <div class="grid">
+        <article class="card review reveal">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote>John built a clean, fast website that works perfectly on phones. He listened carefully to what I needed and explained everything clearly.</blockquote>
+          <div class="person">
+            <img src="images/reviews/review-1.jpg" alt="" width="48" height="48" loading="lazy" style="object-fit:cover;border-radius:50%" onerror="this.onerror=null;this.src='images/reviews/avatar-1.svg'">
+            <div><strong>Jonathan Obonyo</strong><span>Boutique Manager</span></div>
+          </div>
+        </article>
+        <article class="card review reveal">
+          <div class="stars" aria-label="5 out of 4 stars">★★★★★</div>
+          <blockquote>Professional, polite and easy to work with. The design looked exactly the way we imagined, and every change was made quickly.</blockquote>
+          <div class="person">
+            <img src="images/reviews/review-2.jpg" alt="" width="48" height="48" loading="lazy" style="object-fit:cover;border-radius:50%" onerror="this.onerror=null;this.src='images/reviews/avatar-2.svg'">
+            <div><strong>Peter Irungu</strong><span>HR</span></div>
+          </div>
+        </article>
+        <article class="card review reveal">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote>He pays close attention to detail and stays calm under pressure. I would happily work with him again.</blockquote>
+          <div class="person">
+            <img src="images/reviews/review-3.jpg" alt="" width="48" height="48" loading="lazy" style="object-fit:cover;border-radius:50%" onerror="this.onerror=null;this.src='images/reviews/avatar-3.svg'">
+            <div><strong>Doc. Makori</strong><span>Lecturer/Supervisor</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CALL TO ACTION -->
+  <section class="section">
+    <div class="container"><div class="cta reveal">
+      <h2>Have a project in mind?</h2>
+      <p class="muted">Let's build something clean, fast and useful together.</p>
+      <a class="button primary" href="contact.html">Get in touch</a>
+    </div></div>
+  </section>
+</main>
+
+<footer>
+  <div class="social"></div>
+  <p>© 2026 John Newton · <a href="mailto:johnnewton2873@gmail.com">johnnewton2873@gmail.com</a></p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

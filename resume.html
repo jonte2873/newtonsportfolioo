@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Résumé | John Newton</title>
+<meta name="description" content="Résumé of John Newton, full-stack developer and graphic designer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<!-- apply the saved theme before the page paints (no flash) -->
+<script>document.documentElement.dataset.theme = localStorage.getItem('jn-theme') || 'dark';</script>
+</head>
+<body>
+
+<header>
+  <div class="nav-bar">
+    <a class="logo" href="index.html">John <span>Newton</span></a>
+    <nav id="menu">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="resume.html" class="active">Résumé</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <button class="icon-button" id="theme-btn" aria-label="Light or dark theme"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+      <button class="icon-button" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span class="bars"><i></i><i></i><i></i></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="section page-start">
+    <div class="container">
+      <div class="no-print center">
+        <h1 class="center">My <span class="accent">résumé</span></h1>
+        <button class="button primary" onclick="window.print()">Download / Print PDF</button>
+      </div>
+
+      <div class="cv reveal" style="margin-top:1.8rem;">
+        <div class="cv-side">
+          <img src="images/john-1.jpg" alt="John Newton">
+          <h2 class="center" style="color:#fff;font-size:1.4rem;">John Newton</h2>
+          <p class="center" style="color:var(--main);font-size:.85rem;">Full-Stack Developer · Graphic Designer</p>
+
+          <h3>Contact</h3>
+          <ul>
+            <li>Email: johnnewton2873@gmail.com</li>
+            <li>Phone: +254 711 293 066</li>
+            <li>Location: Kenya</li>
+          </ul>
+
+          <h3>Technical skills</h3>
+          <ul>
+            <li>HTML5 <div class="bar"><span style="--w:90%"></span></div></li>
+            <li>CSS3 <div class="bar"><span style="--w:85%"></span></div></li>
+            <li>JavaScript <div class="bar"><span style="--w:80%"></span></div></li>
+            <li>PHP <div class="bar"><span style="--w:75%"></span></div></li>
+            <li>MySQL <div class="bar"><span style="--w:75%"></span></div></li>
+            <li>Graphic design <div class="bar"><span style="--w:80%"></span></div></li>
+          </ul>
+
+          <h3>Cloud &amp; service</h3>
+          <ul>
+            <li>AWS Cloud Practitioner</li>
+            <li>Barista</li>
+            <li>Mixology</li>
+          </ul>
+
+          <h3>Personal strengths</h3>
+          <ul>
+            <li>Customer service</li>
+            <li>Teamwork</li>
+            <li>Clear communication</li>
+            <li>Staying calm under pressure</li>
+            <li>Quick learner</li>
+          </ul>
+        </div>
+
+        <div class="cv-main">
+          <h2>Profile</h2>
+          <p>Motivated full-stack web developer and graphic designer who builds responsive, secure web applications with HTML5, CSS3, JavaScript, PHP and MySQL. I am an AWS Cloud Practitioner, and I am also trained as a barista and a mixologist, so I combine technical skill with excellent customer service.</p>
+          <p style="margin-top:10px;">I am reliable, quick to learn and comfortable working in a team or on my own. I write clean, well-organised code, keep my work area tidy and give every project, and every guest, a polished, professional experience. I am looking for a role where I can keep growing and add real value from the first day.</p>
+
+          <h2>What I can do</h2>
+          <div class="cv-item"><h3>Web development and design</h3>
+            <ul>
+              <li>Build responsive websites and web applications with HTML5, CSS3 and JavaScript</li>
+              <li>Develop secure login, databases and reports with PHP and MySQL</li>
+              <li>Design logos, posters and clean page layouts</li>
+              <li>Test, debug and maintain code so it stays easy to update</li>
+            </ul>
+          </div>
+          <div class="cv-item"><h3>Barista</h3>
+            <ul>
+              <li>Prepare espresso-based drinks, steam and texture milk, and pour latte art</li>
+              <li>Take orders accurately and serve guests quickly, politely and with a smile</li>
+              <li>Keep the coffee station clean, stocked and organised</li>
+              <li>Follow hygiene and food-safety standards</li>
+            </ul>
+          </div>
+          <div class="cv-item"><h3>Mixology</h3>
+            <ul>
+              <li>Mix classic and signature cocktails with balanced flavours and consistent recipes</li>
+              <li>Garnish and present every drink to a high standard</li>
+              <li>Serve alcohol responsibly and respect the law and the guest</li>
+              <li>Work efficiently during busy periods without losing quality</li>
+            </ul>
+          </div>
+          <div class="cv-item"><h3>Cloud computing (AWS)</h3>
+            <ul>
+              <li>Explain cloud concepts and core AWS services in plain language</li>
+              <li>Understand cloud security, the shared responsibility model, pricing and support</li>
+              <li>Apply cloud thinking when planning and building web applications</li>
+            </ul>
+          </div>
+
+          <h2>Education</h2>
+          <div class="cv-item"><small>2026</small><h3>Web Development (WEB 101), Certificate</h3><p class="muted">KCA University, PTTI ICT. Covered HTML5, CSS3, JavaScript, PHP and MySQL.</p></div>
+
+          <h2>Certifications &amp; training</h2>
+          <div class="cv-item"><small>2026</small><h3>AWS Cloud Practitioner</h3><p class="muted">Cloud concepts, core AWS services, security, and pricing and support.</p></div>
+          <div class="cv-item"><small>2026</small><h3>Barista</h3><p class="muted">Espresso preparation, milk texturing, latte art, customer service and hygiene.</p></div>
+          <div class="cv-item"><small>2026</small><h3>Mixology</h3><p class="muted">Classic and signature cocktails, garnish and presentation, and responsible bar service.</p></div>
+
+          <h2>Projects</h2>
+          <div class="cv-item"><small>2026</small><h3>Personal Expense &amp; Budget Tracker</h3>
+            <p class="muted">Full-stack web application for managing personal finances.</p>
+            <ul>
+              <li>Secure login with hashed passwords and prepared statements</li>
+              <li>Add, edit and delete transactions, with monthly budgets</li>
+              <li>Charts, CSV import and export, and printable monthly reports</li>
+            </ul>
+          </div>
+
+          <h2>Experience</h2>
+          <!-- Add your real jobs here. Copy this block for each role. -->
+          <div class="cv-item"><small>2026</small><h3>Your role, Company</h3>
+            <ul>
+              <li>Have built a successesful and responsive personal budget and expense tracke that helps everyone to track their spendings.</li>
+              <li>Have also built projects that am still holding in my local computer,yet to host to go around.</li>
+            </ul>
+          </div>
+
+          <h2>Key strengths</h2>
+          <span class="tag">Responsive design</span><span class="tag">Secure coding</span><span class="tag">Clean code</span><span class="tag">Problem solving</span><span class="tag">AWS cloud fundamentals</span><span class="tag">Espresso &amp; latte art</span><span class="tag">Cocktail making</span><span class="tag">Responsible bar service</span><span class="tag">Customer service</span><span class="tag">Working under pressure</span><span class="tag">Teamwork</span><span class="tag">Attention to detail</span>
+
+          <p class="cv-note">References available on request.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="social"></div>
+  <p>© 2026 John Newton · <a href="mailto:johnnewton2873@gmail.com">johnnewton2873@gmail.com</a></p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

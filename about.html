@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About | John Newton</title>
+<meta name="description" content="About John Newton, full-stack web developer and graphic designer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<!-- apply the saved theme before the page paints (no flash) -->
+<script>document.documentElement.dataset.theme = localStorage.getItem('jn-theme') || 'dark';</script>
+</head>
+<body>
+
+<header>
+  <div class="nav-bar">
+    <a class="logo" href="index.html">John <span>Newton</span></a>
+    <nav id="menu">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="resume.html">Résumé</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <button class="icon-button" id="theme-btn" aria-label="Light or dark theme"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+      <button class="icon-button" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span class="bars"><i></i><i></i><i></i></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="section page-start">
+    <div class="container two-columns">
+      <img class="about-photo zoomable reveal" width="1000" height="1500" src="images/john-2.jpg" alt="John Newton standing in a studio">
+      <div class="reveal">
+        <h1>About <span class="accent">me</span></h1>
+        <p>I'm John Newton, a full-stack web developer and graphic designer. I like turning everyday problems into clean, working software.</p>
+        <p>On the front end I use HTML5, CSS3 and JavaScript to build responsive, interactive pages. On the back end I use PHP and MySQL for login, data and reports.</p>
+        <p>Outside the code editor, I am trained as a barista and a mixologist, and I have completed AWS Cloud Practitioner. I enjoy work where people and technology meet. Whether I am building a website, preparing a flat white or mixing a cocktail, I stay calm, work accurately and put the customer first.</p>
+        <p>I am reliable, quick to learn and happy to work in a team. I take feedback well, I keep my work area tidy, and I always aim to leave people with a great experience.</p>
+        <p class="muted"><strong>Studying:</strong> Web Development (WEB 101), KCA University PTTI<br>
+           <strong>Certified / trained:</strong> AWS Cloud Practitioner · Barista · Mixology<br>
+           <strong>Email:</strong> johnnewton2873@gmail.com</p>
+        <div class="button-row">
+          <a class="button primary" href="resume.html">View résumé</a>
+          <a class="button" href="contact.html">Contact me</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="capabilities">
+    <div class="container">
+      <h2 class="center reveal">What I can <span class="accent">do for you</span></h2>
+      <p class="muted center reveal" style="max-width:640px;margin:0 auto 34px;">Whether you need a website, a friendly face behind the counter or someone who understands the cloud, here is what I can bring to your team.</p>
+      <div class="grid">
+        <div class="card reveal">
+          <h3>As a web developer</h3>
+          <ul class="checklist">
+            <li>Build responsive websites and web apps with HTML5, CSS3 and JavaScript</li>
+            <li>Create secure login, databases and reports with PHP and MySQL</li>
+            <li>Design clean layouts, posters and logos</li>
+            <li>Fix bugs, update content and keep code tidy and easy to maintain</li>
+          </ul>
+        </div>
+        <div class="card reveal">
+          <h3>As a barista and mixologist</h3>
+          <ul class="checklist">
+            <li>Prepare espresso drinks, steam milk and pour latte art</li>
+            <li>Make classic and signature cocktails with balanced flavours</li>
+            <li>Serve guests quickly, politely and accurately during busy periods</li>
+            <li>Keep the bar and coffee station clean, stocked and organised</li>
+            <li>Serve alcohol responsibly and follow hygiene and safety rules</li>
+          </ul>
+        </div>
+        <div class="card reveal">
+          <h3>With AWS cloud knowledge</h3>
+          <ul class="checklist">
+            <li>Explain core cloud ideas and AWS services in plain language</li>
+            <li>Understand cloud security and the shared responsibility model</li>
+            <li>Think about cost, reliability and growth when planning a solution</li>
+            <li>Keep learning towards more advanced cloud roles</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="certificates">
+    <div class="container">
+      <h2 class="center reveal">Beyond <span class="accent">code</span></h2>
+      <p class="muted center reveal" style="max-width:620px;margin:0 auto 34px;">I am an AWS Cloud Practitioner, and I am also trained as a barista and a mixologist. The cloud gives me structure, while the bar taught me people skills, speed and an eye for detail.</p>
+      <div class="grid">
+        <article class="card cert reveal">
+          <!-- To use your own picture: save it in images/certs/ and change the src below -->
+          <div class="cert-image">
+            <img class="zoomable" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5izGplQqKAHYBb_kidh5-hLyDzrFrbY5JYcvZO95NUA&s=10" alt="AWS Cloud" width="600" height="400" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='images/certs/aws-cloud.svg'">
+            <span class="cert-badge"><img src="images/logos/aws.svg" alt="AWS"></span>
+          </div>
+          <div class="cert-body">
+            <span class="cert-kicker">Cloud · AWS</span>
+            <h3>AWS Cloud Practitioner</h3>
+            <p class="muted">Foundational knowledge of the AWS Cloud, including core services, security, pricing and support. I apply cloud thinking to the web applications I build.</p>
+            <div><span class="tag">Cloud concepts</span><span class="tag">Security</span><span class="tag">Core services</span><span class="tag">Pricing &amp; support</span></div>
+          </div>
+        </article>
+        <article class="card cert reveal">
+          <!-- To use your own picture: save it in images/certs/ and change the src below -->
+          <div class="cert-image">
+            <img class="zoomable" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ-mY5OTztUFklhRUIVHUnNATODPhptUKeaofMuff_nw&s=10" alt="Barista coffee" width="600" height="400" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='images/certs/barista.svg'">
+          </div>
+          <div class="cert-body">
+            <span class="cert-kicker">Hospitality · Barista</span>
+            <h3>Barista</h3>
+            <p class="muted">Trained to prepare consistent, café-quality coffee, from espresso extraction and milk texturing to latte art. I work quickly, keep a spotless station and welcome every customer warmly.</p>
+            <div><span class="tag">Espresso</span><span class="tag">Latte art</span><span class="tag">Customer service</span></div>
+          </div>
+        </article>
+        <article class="card cert reveal">
+          <!-- To use your own picture: save it in images/certs/ and change the src below -->
+          <div class="cert-image">
+            <img class="zoomable" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpU_I77mFN6OFnaXTwPFqR9VJ4qzx1Yo4sfTNf7uS0-w&s=10" alt="Cocktail drink" width="600" height="400" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='images/certs/mixology.svg'">
+          </div>
+          <div class="cert-body">
+            <span class="cert-kicker">Hospitality · Mixology</span>
+            <h3>Mixology</h3>
+            <p class="muted">Trained in classic and signature cocktails. I focus on balanced flavours, precise technique and polished presentation, always with responsible service.</p>
+            <div><span class="tag">Classic cocktails</span><span class="tag">Garnish &amp; presentation</span><span class="tag">Bar service</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="container">
+      <h2 class="center reveal">How I <span class="accent">work</span></h2>
+      <div class="grid">
+        <div class="card reveal"><h3>Responsive first</h3><p class="muted">Every page looks right on a phone, tablet and desktop.</p></div>
+        <div class="card reveal"><h3>Secure</h3><p class="muted">Hashed passwords, prepared statements and validated input.</p></div>
+        <div class="card reveal"><h3>Tidy code</h3><p class="muted">Organised files and comments so it is easy to edit later.</p></div>
+        <div class="card reveal"><h3>Customer first</h3><p class="muted">I greet every guest warmly, listen to the order and make sure they leave happy, whether the order is a coffee or a website.</p></div>
+        <div class="card reveal"><h3>Fast and accurate</h3><p class="muted">I stay calm in a busy rush and keep every order correct, from a quick espresso to a round of cocktails.</p></div>
+        <div class="card reveal"><h3>Clean and safe</h3><p class="muted">I keep my station spotless and follow hygiene and food-safety rules every time.</p></div>
+        <div class="card reveal"><h3>Responsible service</h3><p class="muted">I follow consistent recipes, present drinks well and serve alcohol responsibly, with respect for the guest and the law.</p></div>
+        <div class="card reveal"><h3>Team player</h3><p class="muted">I communicate clearly, support my colleagues and help the whole team deliver a great experience.</p></div>
+        <div class="card reveal"><h3>Cloud-minded</h3><p class="muted">My AWS Cloud Practitioner knowledge helps me plan with security, cost and reliability in mind.</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="social"></div>
+  <p>© 2026 John Newton · <a href="mailto:johnnewton2873@gmail.com">johnnewton2873@gmail.com</a></p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

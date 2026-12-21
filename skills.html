@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skills | John Newton</title>
+<meta name="description" content="The languages and tools John Newton works with.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<!-- apply the saved theme before the page paints (no flash) -->
+<script>document.documentElement.dataset.theme = localStorage.getItem('jn-theme') || 'dark';</script>
+</head>
+<body>
+
+<header>
+  <div class="nav-bar">
+    <a class="logo" href="index.html">John <span>Newton</span></a>
+    <nav id="menu">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html" class="active">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="resume.html">Résumé</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <button class="icon-button" id="theme-btn" aria-label="Light or dark theme"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+      <button class="icon-button" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span class="bars"><i></i><i></i><i></i></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="section page-start">
+    <div class="container">
+      <h1 class="center reveal">My <span class="accent">skills</span></h1>
+
+      <h2 class="reveal">Front-end languages</h2>
+      <p class="muted reveal" style="margin-bottom:22px;">The bars show my comfort level.<code></code></p>
+      <div class="grid">
+        <div class="card skill reveal">
+          <img src="images/logos/html5.svg" alt="HTML5 logo">
+          <h3>HTML5</h3>
+          <p class="muted">Semantic page structure, forms and media.</p>
+          <div class="bar"><span style="--w:90%"></span></div>
+        </div>
+        <div class="card skill reveal">
+          <img src="images/logos/css3.svg" alt="CSS3 logo">
+          <h3>CSS3</h3>
+          <p class="muted">Flexbox, grid, themes, animations and responsive layouts.</p>
+          <div class="bar"><span style="--w:85%"></span></div>
+        </div>
+        <div class="card skill favourite reveal">
+          <img src="images/logos/javascript.svg" alt="JavaScript logo">
+          <h3>JavaScript</h3>
+          <p class="muted">DOM, form validation, live filtering, charts and animations.</p>
+          <div class="bar"><span style="--w:80%"></span></div>
+        </div>
+      </div>
+
+      <h2 class="reveal" style="margin-top:2.8rem;">Back-end &amp; database</h2>
+      <div class="grid" style="margin-top:22px;">
+        <div class="card skill reveal">
+          <img src="images/logos/php.svg" alt="PHP logo">
+          <h3>PHP</h3>
+          <p class="muted">Sessions, login, CRUD and secure form handling.</p>
+          <div class="bar"><span style="--w:75%"></span></div>
+        </div>
+        <div class="card skill reveal">
+          <img src="images/logos/mysql.svg" alt="MySQL logo">
+          <h3>MySQL</h3>
+          <p class="muted">Database design, joins and prepared statements.</p>
+          <div class="bar"><span style="--w:75%"></span></div>
+        </div>
+      </div>
+
+      <h2 class="reveal" style="margin-top:2.8rem;">Cloud · AWS</h2>
+      <div class="grid" style="margin-top:22px;grid-template-columns:1fr;">
+        <article class="card cert wide reveal">
+          <!-- To use your own picture: save it in images/certs/ and change the src below -->
+          <div class="cert-image">
+            <img class="zoomable" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5izGplQqKAHYBb_kidh5-hLyDzrFrbY5JYcvZO95NUA&s=10" alt="AWS Cloud" width="600" height="400" decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='images/certs/aws-cloud.svg'" loading="lazy">
+            <span class="cert-badge"><img src="images/logos/aws.svg" alt="AWS"></span>
+          </div>
+          <div class="cert-body">
+            <span class="cert-kicker">Cloud · AWS</span>
+            <h3>AWS Cloud Practitioner</h3>
+            <p class="muted">Foundational knowledge of the AWS Cloud, including core services, security, pricing and support. I apply cloud thinking to the web applications I build.</p>
+            <div><span class="tag">Cloud concepts</span><span class="tag">Security</span><span class="tag">Core services</span><span class="tag">Pricing &amp; support</span></div>
+          </div>
+        </article>
+      </div>
+
+      <h2 class="reveal" style="margin-top:2.8rem;">Barista &amp; mixology</h2>
+      <p class="muted reveal" style="margin-bottom:22px;">Serving customers taught me patience, speed and attention to detail. I bring the same habits to every client project.</p>
+      <p class="reveal" style="margin:-10px 0 22px;">
+        <span class="tag">Customer service</span><span class="tag">Working under pressure</span><span class="tag">Teamwork</span><span class="tag">Hygiene &amp; safety</span><span class="tag">Attention to detail</span>
+      </p>
+      <div class="grid">
+        <article class="card cert reveal">
+          <!-- To use your own picture: save it in images/certs/ and change the src below -->
+          <div class="cert-image">
+            <img class="zoomable" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ-mY5OTztUFklhRUIVHUnNATODPhptUKeaofMuff_nw&s=10" alt="Barista coffee" width="600" height="400" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src=\'images/certs/barista.svg\'">
+          </div>
+          <div class="cert-body">
+            <span class="cert-kicker">Hospitality · Barista</span>
+            <h3>Barista</h3>
+            <p class="muted">Trained to prepare consistent, café-quality coffee, from espresso extraction and milk texturing to latte art. I work quickly, keep a spotless station and welcome every customer warmly.</p>
+            <div><span class="tag">Espresso</span><span class="tag">Latte art</span><span class="tag">Customer service</span></div>
+          </div>
+        </article>
+        <article class="card cert reveal">
+          <!-- To use your own picture: save it in images/certs/ and change the src below -->
+          <div class="cert-image">
+            <img class="zoomable" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpU_I77mFN6OFnaXTwPFqR9VJ4qzx1Yo4sfTNf7uS0-w&s=10" alt="Cocktail drink" width="600" height="400" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src=\'images/certs/mixology.svg\'">
+          </div>
+          <div class="cert-body">
+            <span class="cert-kicker">Hospitality · Mixology</span>
+            <h3>Mixology</h3>
+            <p class="muted">Trained in classic and signature cocktails. I focus on balanced flavours, precise technique and polished presentation, always with responsible service.</p>
+            <div><span class="tag">Classic cocktails</span><span class="tag">Garnish &amp; presentation</span><span class="tag">Bar service</span></div>
+          </div>
+        </article>
+      </div>
+
+      <h2 class="reveal" style="margin-top:2.8rem;">Also</h2>
+      <div class="reveal">
+        <span class="tag">Graphic design</span><span class="tag">Responsive design</span><span class="tag">Chart.js</span>
+        <span class="tag">Form validation</span><span class="tag">Authentication</span><span class="tag">CSV import / export</span>
+        <span class="tag">AWS Cloud</span><span class="tag">Cloud security basics</span><span class="tag">Espresso &amp; latte art</span><span class="tag">Cocktail making</span><span class="tag">Responsible bar service</span><span class="tag">Customer service</span><span class="tag">Teamwork</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="social"></div>
+  <p>© 2026 John Newton · <a href="mailto:johnnewton2873@gmail.com">johnnewton2873@gmail.com</a></p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

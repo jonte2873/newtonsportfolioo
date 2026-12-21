@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects | John Newton</title>
+<meta name="description" content="Projects built by John Newton.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<!-- apply the saved theme before the page paints (no flash) -->
+<script>document.documentElement.dataset.theme = localStorage.getItem('jn-theme') || 'dark';</script>
+</head>
+<body>
+
+<header>
+  <div class="nav-bar">
+    <a class="logo" href="index.html">John <span>Newton</span></a>
+    <nav id="menu">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="resume.html">Résumé</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <button class="icon-button" id="theme-btn" aria-label="Light or dark theme"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+      <button class="icon-button" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span class="bars"><i></i><i></i><i></i></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="section page-start">
+    <div class="container">
+      <h1 class="center reveal">My <span class="accent">projects</span></h1>
+      <div class="grid">
+
+        <div class="card reveal">
+          <div class="project-image">Budget Tracker</div>
+          <h3>Personal Expense &amp; Budget Tracker</h3>
+          <p class="muted">Record income and expenses, set monthly budgets and see charts and printable monthly reports.</p>
+          <ul class="project-list">
+            <li>Secure login with hashed passwords</li>
+            <li>Add, edit and delete transactions</li>
+            <li>CSV import and export</li>
+          </ul>
+          <span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span><span class="tag">PHP</span><span class="tag">MySQL</span>
+        </div>
+
+        <!-- Copy this card to add another project -->
+        <div class="card reveal">
+          <div class="project-image">Progressing projects</div>
+          <h3>ONGOING PROJECT</h3>
+          <p class="muted">Student online attendance trace.It will be able to store every students present days and absent days</p>
+          <span class="tag">still on localhost</span>
+        </div>
+
+        <div class="card reveal">
+          <div class="project-image">  EVER WORKING TO IMPROVE SKILLS</div>
+          <h3>Graphic design</h3>
+          <p class="muted">Posters, logos or brand work are available when you need them. (<code>images</code> folder).</p>
+          <span class="tag">ALL 2D & 3D Designs</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="social"></div>
+  <p>© 2026 John Newton · <a href="mailto:johnnewton2873@gmail.com">johnnewton2873@gmail.com</a></p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
